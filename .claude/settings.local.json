@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source /home/yoda/Developer/AIProjects/expense-tracker/ET/bin/activate)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
